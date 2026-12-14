@@ -2,7 +2,7 @@
 
 Download builds from [Releases](https://github.com/eightscrow/enchilada-releases/releases).
 
-I might pick this up again in early 2027. If I do, new builds will be published here.
+New builds will be published here.
 
 ## Installation
 
