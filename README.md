@@ -34,5 +34,5 @@ In recovery, select **Apply update → Apply from ADB**, then run
 
 ## Discord
 
-*An invite may be added here later.*
+[Join the Discord server](https://discord.gg/wqtkCqFAES)
 
